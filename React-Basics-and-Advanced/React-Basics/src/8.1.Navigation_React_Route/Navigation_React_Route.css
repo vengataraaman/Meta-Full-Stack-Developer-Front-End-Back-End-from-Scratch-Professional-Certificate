@@ -1,0 +1,13 @@
+/* a {
+    color: red;
+    font-weight: bold;
+    padding: 20px;
+    margin: 8x;
+} */
+
+.nav-item {
+    color: rgb(30, 0, 255);
+    font-weight: bold;
+    padding: 20px;
+    margin: 8x;
+}
